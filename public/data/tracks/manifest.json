@@ -1,0 +1,392 @@
+[
+ {
+  "id": "log-01",
+  "fileName": "track-01-linzhou-expert.igc",
+  "pilot": "陈岭",
+  "glider": "Ozone Enzo 3",
+  "siteId": "site-01-linzhou",
+  "date": "2026-05-18",
+  "durationSec": 11520,
+  "maxAltMsl": 2802,
+  "maxGainM": 1585,
+  "distanceKm": 136.35,
+  "triangleKm": 5.07,
+  "thermalCount": 4,
+  "avgClimb": 1.06,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 1,
+   "reachableCoverage": 1,
+   "landingInsideEnvelope": true,
+   "cloudbaseErrorM": 168.17842495097284,
+   "overallScore": 0.9719702625081712,
+   "matchedThermals": 4,
+   "observedThermals": 4,
+   "details": {
+    "matchedObserved": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "matchedForecast": [
+     0,
+     25,
+     31,
+     20
+    ],
+    "coveragePoints": 577,
+    "totalPoints": 577,
+    "landingE": -6187.271135664259,
+    "landingN": 8570.20034733356
+   }
+  }
+ },
+ {
+  "id": "log-02",
+  "fileName": "track-02-linzhou-novice.igc",
+  "pilot": "王新",
+  "glider": "Nova Aonic 2 (EN-B)",
+  "siteId": "site-01-linzhou",
+  "date": "2026-05-18",
+  "durationSec": 355,
+  "maxAltMsl": 1229,
+  "maxGainM": 462,
+  "distanceKm": 2.37,
+  "triangleKm": 1.58,
+  "thermalCount": 0,
+  "avgClimb": 0,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 0,
+   "reachableCoverage": 0.7777777777777778,
+   "landingInsideEnvelope": false,
+   "cloudbaseErrorM": -1,
+   "overallScore": 0.2722222222222222,
+   "matchedThermals": 0,
+   "observedThermals": 0,
+   "details": {
+    "matchedObserved": [],
+    "matchedForecast": [],
+    "coveragePoints": 14,
+    "totalPoints": 18,
+    "landingE": -828.7730324883231,
+    "landingN": 2476.4119006667515
+   }
+  }
+ },
+ {
+  "id": "log-03",
+  "fileName": "track-03-yongji-inter.igc",
+  "pilot": "李淮",
+  "glider": "BGD Cure",
+  "siteId": "site-02-yongji",
+  "date": "2026-06-02",
+  "durationSec": 9360,
+  "maxAltMsl": 2175,
+  "maxGainM": 1358,
+  "distanceKm": 112.52,
+  "triangleKm": 3.84,
+  "thermalCount": 3,
+  "avgClimb": 1.48,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 1,
+   "reachableCoverage": 1,
+   "landingInsideEnvelope": true,
+   "cloudbaseErrorM": 263.46586033999665,
+   "overallScore": 0.9560890232766672,
+   "matchedThermals": 3,
+   "observedThermals": 3,
+   "details": {
+    "matchedObserved": [
+     1,
+     2,
+     0
+    ],
+    "matchedForecast": [
+     10,
+     2,
+     26
+    ],
+    "coveragePoints": 469,
+    "totalPoints": 469,
+    "landingE": -1444.6318877664103,
+    "landingN": -2991.3277633331395
+   }
+  }
+ },
+ {
+  "id": "log-04",
+  "fileName": "track-04-jiangyin-novice.igc",
+  "pilot": "赵晓",
+  "glider": "Gin Atlas (EN-A)",
+  "siteId": "site-03-jiangsheng",
+  "date": "2026-07-09",
+  "durationSec": 100,
+  "maxAltMsl": 243,
+  "maxGainM": 126,
+  "distanceKm": 1.18,
+  "triangleKm": 0.78,
+  "thermalCount": 0,
+  "avgClimb": 0,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 0,
+   "reachableCoverage": 0.3333333333333333,
+   "landingInsideEnvelope": false,
+   "cloudbaseErrorM": -1,
+   "overallScore": 0.11666666666666665,
+   "matchedThermals": 0,
+   "observedThermals": 0,
+   "details": {
+    "matchedObserved": [],
+    "matchedForecast": [],
+    "coveragePoints": 2,
+    "totalPoints": 6,
+    "landingE": -569.0272949085245,
+    "landingN": 631.6054286663133
+   }
+  }
+ },
+ {
+  "id": "log-05",
+  "fileName": "track-05-guyuan-expert.igc",
+  "pilot": "马朔",
+  "glider": "Ozone Enzo 3",
+  "siteId": "site-04-guyuan",
+  "date": "2026-08-12",
+  "durationSec": 6385,
+  "maxAltMsl": 3470,
+  "maxGainM": 1903,
+  "distanceKm": 80.18,
+  "triangleKm": 5.14,
+  "thermalCount": 3,
+  "avgClimb": 1.09,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 1,
+   "reachableCoverage": 1,
+   "landingInsideEnvelope": true,
+   "cloudbaseErrorM": 272.2035404245792,
+   "overallScore": 0.9546327432625702,
+   "matchedThermals": 3,
+   "observedThermals": 3,
+   "details": {
+    "matchedObserved": [
+     0,
+     1,
+     2
+    ],
+    "matchedForecast": [
+     24,
+     13,
+     50
+    ],
+    "coveragePoints": 320,
+    "totalPoints": 320,
+    "landingE": -10818.42264291077,
+    "landingN": 1765.1612126660405
+   }
+  }
+ },
+ {
+  "id": "log-06",
+  "fileName": "track-06-guyuan-inter.igc",
+  "pilot": "何塬",
+  "glider": "Phi Scala",
+  "siteId": "site-04-guyuan",
+  "date": "2026-08-12",
+  "durationSec": 1980,
+  "maxAltMsl": 3411,
+  "maxGainM": 1864,
+  "distanceKm": 19.73,
+  "triangleKm": 5.09,
+  "thermalCount": 3,
+  "avgClimb": 1.35,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 1,
+   "reachableCoverage": 1,
+   "landingInsideEnvelope": true,
+   "cloudbaseErrorM": 328.5368737579126,
+   "overallScore": 0.9452438543736813,
+   "matchedThermals": 3,
+   "observedThermals": 3,
+   "details": {
+    "matchedObserved": [
+     2,
+     0,
+     1
+    ],
+    "matchedForecast": [
+     50,
+     24,
+     13
+    ],
+    "coveragePoints": 100,
+    "totalPoints": 100,
+    "landingE": -10803.399142504786,
+    "landingN": 1772.5700739996196
+   }
+  }
+ },
+ {
+  "id": "log-07",
+  "fileName": "track-07-dali-expert.igc",
+  "pilot": "段苍",
+  "glider": "BGD Cure 2",
+  "siteId": "site-05-dali",
+  "date": "2026-04-21",
+  "durationSec": 10800,
+  "maxAltMsl": 3953,
+  "maxGainM": 2203,
+  "distanceKm": 131.05,
+  "triangleKm": 9.01,
+  "thermalCount": 9,
+  "avgClimb": 1.21,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 1,
+   "reachableCoverage": 1,
+   "landingInsideEnvelope": true,
+   "cloudbaseErrorM": 160.013090176178,
+   "overallScore": 0.9733311516373037,
+   "matchedThermals": 9,
+   "observedThermals": 9,
+   "details": {
+    "matchedObserved": [
+     6,
+     3,
+     4,
+     5,
+     2,
+     8,
+     7,
+     0,
+     1
+    ],
+    "matchedForecast": [
+     28,
+     7,
+     10,
+     20,
+     21,
+     2,
+     13,
+     12,
+     24
+    ],
+    "coveragePoints": 541,
+    "totalPoints": 541,
+    "landingE": -6855.889761305428,
+    "landingN": -5751.128610000218
+   }
+  }
+ },
+ {
+  "id": "log-08",
+  "fileName": "track-08-tianshan-inter.igc",
+  "pilot": "阿依登",
+  "glider": "Niviuk Arrow",
+  "siteId": "site-06-tianshan",
+  "date": "2026-07-25",
+  "durationSec": 1670,
+  "maxAltMsl": 4097,
+  "maxGainM": 1737,
+  "distanceKm": 19.39,
+  "triangleKm": 7.68,
+  "thermalCount": 2,
+  "avgClimb": 1.46,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 1,
+   "reachableCoverage": 1,
+   "landingInsideEnvelope": true,
+   "cloudbaseErrorM": 222.9945842706211,
+   "overallScore": 0.9628342359548965,
+   "matchedThermals": 2,
+   "observedThermals": 2,
+   "details": {
+    "matchedObserved": [
+     0,
+     1
+    ],
+    "matchedForecast": [
+     19,
+     14
+    ],
+    "coveragePoints": 84,
+    "totalPoints": 84,
+    "landingE": -12937.865617000689,
+    "landingN": 10374.258082000104
+   }
+  }
+ },
+ {
+  "id": "log-09",
+  "fileName": "track-09-wuyi-novice.igc",
+  "pilot": "林雾",
+  "glider": "Advance Alpha (EN-A)",
+  "siteId": "site-07-wuyishan",
+  "date": "2026-09-05",
+  "durationSec": 60,
+  "maxAltMsl": 407,
+  "maxGainM": 83,
+  "distanceKm": 0.6,
+  "triangleKm": 0.4,
+  "thermalCount": 0,
+  "avgClimb": 0,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 0,
+   "reachableCoverage": 0,
+   "landingInsideEnvelope": false,
+   "cloudbaseErrorM": -1,
+   "overallScore": 0,
+   "matchedThermals": 0,
+   "observedThermals": 0,
+   "details": {
+    "matchedObserved": [],
+    "matchedForecast": [],
+    "coveragePoints": 0,
+    "totalPoints": 4,
+    "landingE": -1643.1332717996663,
+    "landingN": 1387.309284666526
+   }
+  }
+ },
+ {
+  "id": "log-10",
+  "fileName": "track-10-ordos-expert.igc",
+  "pilot": "乌兰图",
+  "glider": "Ozone Enzo 3",
+  "siteId": "site-08-ordos",
+  "date": "2026-06-30",
+  "durationSec": 90,
+  "maxAltMsl": 1427,
+  "maxGainM": 96,
+  "distanceKm": 0.95,
+  "triangleKm": 0.63,
+  "thermalCount": 0,
+  "avgClimb": 0,
+  "source": "demo",
+  "validation": {
+   "triggerPrecision": 0,
+   "reachableCoverage": 0.2,
+   "landingInsideEnvelope": false,
+   "cloudbaseErrorM": -1,
+   "overallScore": 0.06999999999999999,
+   "matchedThermals": 0,
+   "observedThermals": 0,
+   "details": {
+    "matchedObserved": [],
+    "matchedForecast": [],
+    "coveragePoints": 1,
+    "totalPoints": 5,
+    "landingE": -2957.0575135656954,
+    "landingN": 2096.7077573334477
+   }
+  }
+ }
+]

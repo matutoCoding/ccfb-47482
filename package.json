@@ -1,0 +1,21 @@
+{
+  "name": "thermal-xc",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "热气流预报与越野航线规划系统 (Thermal forecasting & cross-country route planning)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "gen": "tsx scripts/generate-data.ts",
+    "test": "tsx scripts/run-tests.ts",
+    "smoke": "tsx scripts/smoke-cdp.ts && tsx scripts/smoke-pages.ts && tsx scripts/smoke-interact.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

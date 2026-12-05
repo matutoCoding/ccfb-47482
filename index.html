@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>热气流预报与越野航线规划系统</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          Thermal-XC
+          <small>热气流预报 · 越野航线规划</small>
+        </div>
+        <nav id="tabs" class="tabs"></nav>
+        <div id="site-select" class="site-picker"></div>
+      </header>
+      <main>
+        <div id="page-root" class="page"></div>
+      </main>
+    </div>
+    <div id="busy" class="busy-mask" style="display:none">
+      <div class="box">
+        <div class="spinner"></div>
+        <span class="busy-text"></span>
+      </div>
+    </div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>
